@@ -6,8 +6,8 @@
    4. Partículas en canvas que siguen al mouse
    ========================================================= */
 
-const GITHUB = "https://github.com/Rumenco1221/";
-const PAGES = "https://rumenco1221.github.io/";
+const GITHUB = "https://github.com/estela-oviedo-data/";
+const PAGES = "https://estela-oviedo-data.github.io/";
 
 // ---------- 1. Efecto máquina de escribir ----------
 const frases = ["sitios web", "dashboards en Power BI", "consultas SQL", "automatizaciones con Python"];

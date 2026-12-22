@@ -4,7 +4,7 @@
 
 Portfolio personal con estética neón: texto que se escribe solo, partículas que esquivan el mouse, proyectos filtrables y barras de habilidades animadas.
 
-**🔗 Demo en vivo:** https://rumenco1221.github.io/portfolio-neon/
+**🔗 Demo en vivo:** https://estela-oviedo-data.github.io/portfolio-neon/
 
 ![Captura de Portfolio Neón en escritorio](images/captura-escritorio.png)
 
@@ -56,7 +56,7 @@ portfolio-neon/
 
 ## ▶️ Cómo verlo
 
-1. Descargá o cloná el repositorio: `git clone https://github.com/Rumenco1221/portfolio-neon.git`
+1. Descargá o cloná el repositorio: `git clone https://github.com/estela-oviedo-data/portfolio-neon.git`
 2. Abrí `index.html` con doble clic, o usá la extensión **Live Server** de VS Code.
 
 ## ✅ Pruebas
@@ -78,7 +78,7 @@ Verifica SEO básico, semántica, accesibilidad de imágenes y que existan los a
 ## 👩‍💻 Autora
 
 **Estela Oviedo Cortez** — Desarrolladora Full Stack en formación.
-[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/Rumenco1221)
+[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/estela-oviedo-data)
 
 ## 📄 Licencia
 
