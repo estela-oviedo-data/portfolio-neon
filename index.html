@@ -85,5 +85,12 @@
   <footer class="pie">Hecho a mano con HTML, CSS y JavaScript · <span id="anio"></span></footer>
 
   <script src="assets/js/main.js"></script>
+<script>
+// Desde el enlace para redes (?ver=demo) no se muestran enlaces al código
+if (new URLSearchParams(location.search).get("ver") === "demo") {
+  const quitar = () => document.querySelectorAll('a[href*="github.com"]').forEach((a) => (a.closest("dd")?.parentElement || a).remove());
+  quitar(); new MutationObserver(quitar).observe(document.body, { childList: true, subtree: true });
+}
+</script>
 </body>
 </html>
